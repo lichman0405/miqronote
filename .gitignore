@@ -1,0 +1,18 @@
+# Wails
+build/bin
+frontend/dist
+frontend/node_modules
+
+# Build
+bin/
+obj/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+.vscode/
+.idea/
+node_modules/
